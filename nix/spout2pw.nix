@@ -53,7 +53,7 @@ let
   # protocol (952) is far from anything Proton ships.
   wine = wineWow64Packages.stable;
 
-  mingw = pkgsCross.mingwW64.stdenv.cc;
+  mingw = pkgsCross.mingw-msvcrt-x86_64.stdenv.cc;
 
   # `build.sh`'s PipeWire configuration: a static libpipewire with everything we
   # don't need switched off. Kept in upstream's order so the two can be diffed by
